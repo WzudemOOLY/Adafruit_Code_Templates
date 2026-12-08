@@ -6,7 +6,9 @@ aio = Client('BENUTZERNAME', 'PRIVATER_SCHLUESSEL')
 while True:
 
         # Get the last value of the temperature feed.
-        data = aio.receive('temp')
+        print("name the Feed")
+        $Feed = input()
+        data = aio.receive('$Feed')
 
         # Print the value and a message if it's over 100.  Notice that the value is
         # converted from string to int because it always comes back as a string from IO.
