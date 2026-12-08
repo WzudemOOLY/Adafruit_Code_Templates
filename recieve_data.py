@@ -7,8 +7,8 @@ while True:
 
         # Get the last value of the temperature feed.
         print("name the Feed")
-        $Feed = input()
-        data = aio.receive('$Feed')
+        feedname = input()
+        data = aio.receive('feedname')
 
         # Print the value and a message if it's over 100.  Notice that the value is
         # converted from string to int because it always comes back as a string from IO.
